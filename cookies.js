@@ -5,7 +5,7 @@
 function getCookieVal (offset) {
 	var endstr = document.cookie.indexOf (";", offset);
 	if (endstr == -1) { endstr = document.cookie.length; }
-	return decodeURI(document.cookie.substring(offset, endstr));
+	return decodeURIComponent(document.cookie.substring(offset, endstr));
 	}
 
 function GetCookie (name) {
@@ -40,7 +40,7 @@ function DeleteCookie (name,path,domain) {
 //		If set the secure (last arg) to true, you MUST be on an https connection!
 /////////
 function SetCookie (name,value,maxAge,path,domain,sameSite,secure) {
-  document.cookie = name + "=" + encodeURI (value) +
+  document.cookie = name + "=" + encodeURIComponent (value) +
     ((maxAge) ? ";max-age=" + maxAge  : "") +
     ((path) ? ";path=" + path  : "") +
     ((domain) ? ";domain=" + domain : "") +
