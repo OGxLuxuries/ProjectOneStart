@@ -2,7 +2,10 @@
 @import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap');
 
 body {
-    background-image: url("https://freerangestock.com/sample/36401/green-and-white-tablecloth-pattern.jpg");
+    background-color: #f5faf2;
+    background-image:
+        repeating-linear-gradient(0deg, #5b8d4f38 0 22px, transparent 22px 44px),
+        repeating-linear-gradient(90deg, #5b8d4f38 0 22px, transparent 22px 44px);
     font-family: "Oswald", sans-serif;
     font-optical-sizing: auto;
     font-weight: 300;
@@ -13,7 +16,7 @@ body {
     background-color: bisque;
 
    }
-.mofo h1 {
+.mofo label {
     color: rgb(193, 141, 73);
 }
 
